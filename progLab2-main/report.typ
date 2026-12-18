@@ -405,5 +405,5 @@ public:
 
 #text(weight: "bold")[Б.3 Репозиторий проекта]\
 Полный исходный код лабораторной работы на GitHub:
-#link("https://github.com/fbx6094/progLab2")
+#link("https://github.com/VovanTusGit/ProgrLaba2")
 
